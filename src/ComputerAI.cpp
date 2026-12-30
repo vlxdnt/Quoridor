@@ -28,8 +28,8 @@ Move getEasyMove(Piesa players[], int turn, int curentVisitability[][DIM_TABLA])
 		vector<Vector2i> valid;
 		mutare.wallOrientation = (rand() % 2 == 0) ? Orientation::Horizontal : Orientation::Vertical;
 
-		for (int i = 0; i < DIM_TABLA; i++)
-			for (int j = 0; j < DIM_TABLA; j++) {
+		for (int i = 0; i < DIM_TABLA - 1; i++)
+			for (int j = 0; j < DIM_TABLA - 1; j++) {
 				if (walls[i][j].hasHorizontal == false) { 
 					if (walls[i][j].hasVertical) continue;
 					if (j > 0 && walls[i][j - 1].hasVertical) continue;
